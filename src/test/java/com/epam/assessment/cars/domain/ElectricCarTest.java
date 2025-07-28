@@ -26,7 +26,7 @@ class ElectricCarTest {
     }
 
     @Test
-    public void testDrive50km() {
+    public void testDrive50kmRaisesError() {
         int distance = 50;
 
         teslaCar.drive(distance);

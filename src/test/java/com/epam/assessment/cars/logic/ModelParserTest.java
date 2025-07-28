@@ -23,7 +23,7 @@ class ModelParserTest {
     }
 
     @Test
-    public void testParseInvalidType() {
+    public void testParseInvalidTypeRaisesError() {
         String line = "Diesel,BMW,320d,50,5";
         Exception exception = Assertions.assertThrows(IllegalArgumentException.class, () -> {
             ModelParser.parse(line);
@@ -32,7 +32,7 @@ class ModelParserTest {
     }
 
     @Test
-    public void testParseInvalidFormat() {
+    public void testParseInvalidFormatRaisesError() {
         String line = "Electric,Tesla,Model 3 RWD,60";
         Exception exception = Assertions.assertThrows(IllegalArgumentException.class,
                 () -> ModelParser.parse(line));
