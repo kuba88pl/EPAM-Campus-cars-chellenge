@@ -26,7 +26,7 @@ class ElectricCarTest {
     }
 
     @Test
-    public void testDrive50kmRaisesError() {
+    public void testDrive50km() {
         int distance = 50;
 
         teslaCar.drive(distance);
@@ -38,7 +38,7 @@ class ElectricCarTest {
     }
 
     @Test
-    public void testDrive400km() {
+    public void testDrive400kmRaisesError() {
         int distance = 400;
 
         Assertions.assertThrows(IllegalStateException.class,
