@@ -129,7 +129,7 @@ If no model is found, return an empty `Optional` object.
 ## getElectricModelsByBatteryCapacity method
 
 Implement the `getElectricModelsByBatteryCapacity` method, which takes a `batteryCapacityLimit` as a parameter,
-and returns a list of electric models with battery capacity **less than or equal** to the specified limit.
+and returns a list of electric models with battery capacity **greater than or equal** to the specified limit.
 The result should be sorted by the natural ordering of `Model`.
 
 ## Testing
