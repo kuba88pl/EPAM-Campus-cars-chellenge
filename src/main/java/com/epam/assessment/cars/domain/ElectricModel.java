@@ -18,4 +18,12 @@ public class ElectricModel extends Model {
         return energyConsumption;
     }
 
+    @Override
+    public String toString() {
+        return "ElectricModel{manufacturer='" + getManufacturer() +
+                "', modelName='" + getModelName() +
+                "', power=" + getPower() +
+                ", batteryCapacity=" + batteryCapacity +
+                ", energyConsumption=" + energyConsumption + "}";
+    }
 }
