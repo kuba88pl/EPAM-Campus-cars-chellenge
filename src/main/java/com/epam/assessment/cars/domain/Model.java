@@ -1,7 +1,5 @@
 package com.epam.assessment.cars.domain;
 
-import java.io.Serializable;
-
 public class Model implements Comparable<Model> {
     private String manufacturer;
     private String modelName;

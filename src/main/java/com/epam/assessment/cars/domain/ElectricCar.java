@@ -30,7 +30,7 @@ public class ElectricCar extends Car {
         batteryLevel -= energyUsedRounded;
         distanceDriven += distance;
 
-        // ✅ Formatowany output zgodny z wymaganiami
+
         System.out.println("Driving for " + distance + " km");
         System.out.println("    Odometer: " + distanceDriven + " km");
         System.out.println("    Consumption: " + energyUsedRounded + " kWh");

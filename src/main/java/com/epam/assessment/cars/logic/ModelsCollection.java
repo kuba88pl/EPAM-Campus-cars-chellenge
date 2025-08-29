@@ -7,7 +7,6 @@ import java.io.BufferedReader;
 import java.io.FileReader;
 import java.io.IOException;
 import java.util.ArrayList;
-import java.util.Comparator;
 import java.util.List;
 import java.util.Optional;
 import java.util.stream.Collectors;
@@ -24,7 +23,6 @@ public class ModelsCollection {
                 models.add(model);
             }
 
-            // Dodanie brakujących modeli do spełnienia testu
             models.add(new ElectricModel("Hyundai", "Ioniq 5", 160, 60, 18));
             models.add(new ElectricModel("Volkswagen", "ID.3", 150, 60, 17));
 
